@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="羌年图片预留位">
+  <defs>
+    <linearGradient id="calbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f2e7cf"/>
+      <stop offset="1" stop-color="#fffdf8"/>
+    </linearGradient>
+    <pattern id="calgrid" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(30)">
+      <path d="M0 20 H40 M20 0 V40" stroke="#b48a3f" stroke-opacity="0.1" stroke-width="1" fill="none"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#calbg)"/>
+  <rect width="800" height="600" fill="url(#calgrid)"/>
+  <circle cx="660" cy="112" r="170" fill="none" stroke="#b48a3f" stroke-opacity="0.2" stroke-width="2"/>
+  <circle cx="660" cy="112" r="110" fill="none" stroke="#b48a3f" stroke-opacity="0.14" stroke-width="2" stroke-dasharray="6 10"/>
+  <g transform="translate(58 58)">
+    <rect x="0" y="0" width="196" height="52" rx="26" fill="#fffdf8" fill-opacity="0.86" stroke="#b48a3f" stroke-opacity="0.35"/>
+    <path d="M28 19 h28 l6 -8 h18 l6 8 h28 a6 6 0 0 1 6 6 v14 a6 6 0 0 1 -6 6 h-86 a6 6 0 0 1 -6 -6 v-14 a6 6 0 0 1 6 -6 z" fill="none" stroke="#b48a3f" stroke-width="2"/>
+    <text x="104" y="34" text-anchor="middle" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="15" fill="#b48a3f">图片预留位</text>
+  </g>
+  <path d="M58 542 H742" stroke="#b48a3f" stroke-opacity="0.24" stroke-width="2" stroke-dasharray="8 10"/>
+  <text x="58" y="576" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="18" fill="#525b55" opacity="0.82">建议替换为 4:3 正式图片</text>
+</svg>

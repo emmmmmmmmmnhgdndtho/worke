@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="传统工艺图片预留位">
+  <defs>
+    <linearGradient id="herobg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e4ecdf"/>
+      <stop offset="0.55" stop-color="#fffdf8"/>
+      <stop offset="1" stop-color="#e4ecdf"/>
+    </linearGradient>
+    <pattern id="herogrid" width="64" height="64" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+      <path d="M0 32 H64 M32 0 V64" stroke="#5c7d56" stroke-opacity="0.07" stroke-width="1" fill="none"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="url(#herobg)"/>
+  <rect width="1600" height="900" fill="url(#herogrid)"/>
+  <circle cx="1260" cy="420" r="330" fill="none" stroke="#5c7d56" stroke-opacity="0.18" stroke-width="3"/>
+  <circle cx="1260" cy="420" r="240" fill="none" stroke="#5c7d56" stroke-opacity="0.13" stroke-width="3" stroke-dasharray="10 18"/>
+  <text x="1260" y="520" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" font-size="340" fill="#5c7d56" opacity="0.11">艺</text>
+  <g transform="translate(1180 110)">
+    <rect x="0" y="0" width="220" height="58" rx="29" fill="#fffdf8" fill-opacity="0.86" stroke="#5c7d56" stroke-opacity="0.34"/>
+    <path d="M30 21 h30 l7 -9 h20 l7 9 h30 a7 7 0 0 1 7 7 v16 a7 7 0 0 1 -7 7 h-94 a7 7 0 0 1 -7 -7 v-16 a7 7 0 0 1 7 -7 z" fill="none" stroke="#5c7d56" stroke-width="2"/>
+    <text x="120" y="39" text-anchor="middle" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="16" fill="#5c7d56">图片预留位</text>
+  </g>
+  <path d="M1180 740 H1440" stroke="#5c7d56" stroke-opacity="0.25" stroke-width="3" stroke-dasharray="10 14"/>
+  <text x="1180" y="782" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="22" fill="#525b55" opacity="0.8">传统工艺 · 建议替换为宽幅背景图</text>
+</svg>
